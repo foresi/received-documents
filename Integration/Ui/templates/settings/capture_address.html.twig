@@ -14,7 +14,7 @@
 
 {% block dialog_body %}
     <form method="post" id="capture-address-form" action="{{ action }}" class="grid gap-4" novalidate>
-        <input type="hidden" name="_token" value="{{ csrf_token(constant('Foresi\\ReceivedDocuments\\Infrastructure\\Controller\\ReceivedDocumentsSettingsController::TOKEN')) }}">
+        <input type="hidden" name="_token" value="{{ csrf_token(constant('Foresi\\ReceivedDocuments\\Integration\\Ui\\Controller\\ReceivedDocumentsSettingsController::TOKEN')) }}">
         <twig:Ui:TextInput name="label" id="capture-label" :label="'received_documents.capture.field.label'|trans" :help="'received_documents.capture.field.label_hint'|trans" :value="label" :error="error" maxlength="80" autocomplete="off" required />
     </form>
 {% endblock %}

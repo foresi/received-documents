@@ -6,12 +6,13 @@
 
 declare(strict_types=1);
 
-namespace Foresi\ReceivedDocuments\Integration\CashFlow;
+namespace Foresi\ReceivedDocuments\Integration\CashFlow\Ui;
 
 use Foresi\CashFlow\Contract\DocumentPairings;
 use Foresi\CashFlow\Contract\FlowSubject;
 use Foresi\CashFlow\Contract\PairingRefused;
 use Foresi\ReceivedDocuments\Contract\PurchasingSlots;
+use Foresi\ReceivedDocuments\Integration\CashFlow\ReceivedDocumentPairables;
 use Foresi\Ui\Contract\Slot\SlotItem;
 use Foresi\Ui\Contract\Slot\SlotProvider;
 

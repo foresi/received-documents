@@ -6,7 +6,7 @@
 
 declare(strict_types=1);
 
-namespace Foresi\ReceivedDocuments\Integration\CashFlow;
+namespace Foresi\ReceivedDocuments\Integration\CashFlow\Ui;
 
 use Foresi\CashFlow\Contract\DocumentPairings;
 use Foresi\CashFlow\Contract\PairableDocument;
@@ -16,6 +16,7 @@ use Foresi\ReceivedDocuments\Application\ReceivedDocuments;
 use Foresi\ReceivedDocuments\Application\UnknownReceivedDocument;
 use Foresi\ReceivedDocuments\Domain\ReceivedDocument;
 use Foresi\ReceivedDocuments\Infrastructure\Form\ReceivedDocumentScreen;
+use Foresi\ReceivedDocuments\Integration\CashFlow\ReceivedDocumentPairables;
 use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
 use Symfony\Component\HttpFoundation\RedirectResponse;
 use Symfony\Component\HttpFoundation\Request;

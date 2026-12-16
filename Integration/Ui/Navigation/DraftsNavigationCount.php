@@ -6,7 +6,7 @@
 
 declare(strict_types=1);
 
-namespace Foresi\ReceivedDocuments\Infrastructure\Navigation;
+namespace Foresi\ReceivedDocuments\Integration\Ui\Navigation;
 
 use Foresi\ReceivedDocuments\Application\PurchasingNotAllowed;
 use Foresi\ReceivedDocuments\Application\Query\ReceivedDocumentList;

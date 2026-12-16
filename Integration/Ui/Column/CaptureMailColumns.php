@@ -6,7 +6,7 @@
 
 declare(strict_types=1);
 
-namespace Foresi\ReceivedDocuments\Infrastructure\Column;
+namespace Foresi\ReceivedDocuments\Integration\Ui\Column;
 
 use Foresi\Instance\Application\InstanceClock;
 use Foresi\ReceivedDocuments\Application\Mail\RecentMail;

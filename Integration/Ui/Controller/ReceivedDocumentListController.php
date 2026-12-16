@@ -6,7 +6,7 @@
 
 declare(strict_types=1);
 
-namespace Foresi\ReceivedDocuments\Infrastructure\Controller;
+namespace Foresi\ReceivedDocuments\Integration\Ui\Controller;
 
 use Foresi\Attachment\Application\AttachmentRefused;
 use Foresi\Attachment\Application\AttachmentUpload;
@@ -24,23 +24,23 @@ use Foresi\ReceivedDocuments\Application\UploadReceivedDocuments;
 use Foresi\ReceivedDocuments\Application\View\ReceivedDocumentLists;
 use Foresi\ReceivedDocuments\Domain\ReceivedDocumentKind;
 use Foresi\ReceivedDocuments\Domain\ReceivedDocumentRefused;
-use Foresi\ReceivedDocuments\Infrastructure\Column\ReceivedDocumentColumns;
 use Foresi\ReceivedDocuments\Infrastructure\Form\ReceivedDocumentForm;
 use Foresi\ReceivedDocuments\Infrastructure\Form\ReceivedDocumentScreen;
 use Foresi\ReceivedDocuments\Infrastructure\Form\RefusalFields;
-use Foresi\ReceivedDocuments\Infrastructure\Navigation\PurchasingNavigation;
 use Foresi\ReceivedDocuments\Infrastructure\View\ReceivedDocumentViews;
+use Foresi\ReceivedDocuments\Integration\Ui\Column\ReceivedDocumentColumns;
+use Foresi\ReceivedDocuments\Integration\Ui\Navigation\PurchasingNavigation;
 use Foresi\Shared\Application\View\FilterRows;
 use Foresi\Shared\Application\View\ListView;
 use Foresi\Shared\Application\View\ListViews;
 use Foresi\Shared\Application\View\ViewFilter;
 use Foresi\Shared\Application\View\WorkingFilter;
 use Foresi\Shared\Infrastructure\View\FilterSheet;
-use Foresi\Ui\Column\RememberedDisplay;
 use Foresi\Ui\Contract\Opens;
+use Foresi\Ui\Contract\RememberedDisplays;
+use Foresi\Ui\Contract\ViewBars;
 use Foresi\Ui\Contract\WorkingDisplay;
 use Foresi\Ui\Contract\WorkingState;
-use Foresi\Ui\View\ViewBar;
 use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
 use Symfony\Component\HttpFoundation\File\UploadedFile;
 use Symfony\Component\HttpFoundation\InputBag;
@@ -86,8 +86,8 @@ final class ReceivedDocumentListController extends AbstractController
         private readonly TranslatorInterface $translator,
         private readonly ReceivedDocumentColumns $columns,
         private readonly ReceivedDocumentViews $receivedViews,
-        private readonly RememberedDisplay $rememberedDisplay,
-        private readonly ViewBar $viewBar,
+        private readonly RememberedDisplays $rememberedDisplay,
+        private readonly ViewBars $viewBar,
         private readonly FilterSheet $filterSheet,
     ) {
     }

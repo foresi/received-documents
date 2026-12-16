@@ -6,7 +6,7 @@
 
 declare(strict_types=1);
 
-namespace Foresi\ReceivedDocuments\Infrastructure\Controller;
+namespace Foresi\ReceivedDocuments\Integration\Ui\Controller;
 
 use Foresi\Identity\Contract\StaffCheck;
 use Foresi\Instance\Application\InstanceClock;
@@ -19,12 +19,12 @@ use Foresi\ReceivedDocuments\Application\Mail\ReceivedDocumentsPurpose;
 use Foresi\ReceivedDocuments\Application\Mail\RecentMail;
 use Foresi\ReceivedDocuments\Application\Mail\RecentMails;
 use Foresi\ReceivedDocuments\Application\View\CaptureMailLists;
-use Foresi\ReceivedDocuments\Infrastructure\Column\CaptureMailColumns;
+use Foresi\ReceivedDocuments\Integration\Ui\Column\CaptureMailColumns;
 use Foresi\Shared\Application\View\ListSlot;
 use Foresi\Shared\Contract\Refused;
 use Foresi\Shared\Infrastructure\View\FilterSheet;
+use Foresi\Ui\Contract\ListTables;
 use Foresi\Ui\Contract\WorkingState;
-use Foresi\Ui\View\ListTable;
 use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
 use Symfony\Component\HttpFoundation\RedirectResponse;
 use Symfony\Component\HttpFoundation\Request;
@@ -58,7 +58,7 @@ final class ReceivedDocumentsSettingsController extends AbstractController
         private readonly TranslatorInterface $translator,
         private readonly InstanceClock $clock,
         private readonly CaptureMailLists $lists,
-        private readonly ListTable $listTable,
+        private readonly ListTables $listTable,
         private readonly FilterSheet $filterSheet,
     ) {
     }

@@ -6,7 +6,7 @@
 
 declare(strict_types=1);
 
-namespace Foresi\ReceivedDocuments\Infrastructure\Controller;
+namespace Foresi\ReceivedDocuments\Integration\Ui\Controller;
 
 use Foresi\Attachment\Domain\Attachment;
 use Foresi\Instance\Application\InstanceClock;
@@ -32,7 +32,7 @@ use Foresi\ReceivedDocuments\Infrastructure\Form\ReadingScreen;
 use Foresi\ReceivedDocuments\Infrastructure\Form\ReceivedDocumentForm;
 use Foresi\ReceivedDocuments\Infrastructure\Form\ReceivedDocumentScreen;
 use Foresi\ReceivedDocuments\Infrastructure\Form\RefusalFields;
-use Foresi\ReceivedDocuments\Infrastructure\Navigation\PurchasingNavigation;
+use Foresi\ReceivedDocuments\Integration\Ui\Navigation\PurchasingNavigation;
 use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
 use Symfony\Component\HttpFoundation\RedirectResponse;
 use Symfony\Component\HttpFoundation\Request;

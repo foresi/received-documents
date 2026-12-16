@@ -13,7 +13,7 @@
 {% extends '@Ui/layout/app.html.twig' %}
 
 {% set crumbs = [{label: 'nav.group.settings'|trans}, {label: 'received_documents.settings.title'|trans}] %}
-{% set token = csrf_token(constant('Foresi\\ReceivedDocuments\\Infrastructure\\Controller\\ReceivedDocumentsSettingsController::TOKEN')) %}
+{% set token = csrf_token(constant('Foresi\\ReceivedDocuments\\Integration\\Ui\\Controller\\ReceivedDocumentsSettingsController::TOKEN')) %}
 {% set focus = constant('Foresi\\Ui\\Component\\Style::FOCUS') %}
 {% set link_class = 'font-semibold text-current underline underline-offset-2 ' ~ focus %}
 

@@ -6,10 +6,10 @@
 
 declare(strict_types=1);
 
-namespace Foresi\ReceivedDocuments\Infrastructure\Navigation;
+namespace Foresi\ReceivedDocuments\Integration\Ui\Navigation;
 
 use Foresi\Identity\Contract\StaffCheck;
-use Foresi\ReceivedDocuments\Infrastructure\Controller\ReceivedDocumentsSettingsController;
+use Foresi\ReceivedDocuments\Integration\Ui\Controller\ReceivedDocumentsSettingsController;
 use Foresi\Ui\Contract\Navigation\CoreNavigationAreas;
 use Foresi\Ui\Contract\Navigation\NavigationArea;
 use Foresi\Ui\Contract\Navigation\NavigationItem;

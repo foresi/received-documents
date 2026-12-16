@@ -18,7 +18,7 @@
 
 {% set crumbs = [{label: 'nav.group.money'|trans}, {label: 'received_documents.list.title'|trans, href: path('app_received_documents')}, {label: title}] %}
 {% set form_invalid = errors is not empty %}
-{% set token = csrf_token(constant('Foresi\\ReceivedDocuments\\Infrastructure\\Controller\\ReceivedDocumentListController::TOKEN')) %}
+{% set token = csrf_token(constant('Foresi\\ReceivedDocuments\\Integration\\Ui\\Controller\\ReceivedDocumentListController::TOKEN')) %}
 {% set draft = not document.recorded %}
 
 {% block title %}{{ title }}{% endblock %}
